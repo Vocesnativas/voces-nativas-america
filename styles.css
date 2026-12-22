@@ -1187,3 +1187,55 @@ box-shadow:0 20px 40px rgba(0,0,0,.25);
     }
 
 }
+
+
+/* ===== RENOVACIÓN DE PORTADA Y NAVEGACIÓN · 2026 ===== */
+:root{--verde-profundo:#082f25;--verde:#0b5d3b;--dorado:#f4c95d;--crema:#f7f4eb;--tinta:#23342d}
+body{color:var(--tinta);overflow-x:hidden}
+header{background:rgba(6,39,30,.96);border-bottom:1px solid rgba(255,255,255,.12)}
+.contenedor{min-height:78px;padding:12px 0}
+.logo{font-size:clamp(17px,2vw,24px);letter-spacing:-.5px}
+nav{align-items:center;gap:clamp(10px,1.5vw,22px)}
+nav a{font-size:14px;white-space:nowrap}
+.menu-toggle{display:none;background:transparent;color:#fff;border:1px solid #ffffff66;border-radius:10px;padding:8px 12px;font-size:22px;cursor:pointer}
+.hero{margin-top:78px;min-height:calc(88vh - 78px);padding:90px 0 105px;background:radial-gradient(ellipse at 78% 38%,rgba(244,201,93,.18),transparent 34%),linear-gradient(125deg,#061f1a 0%,#0b4935 54%,#12674b 100%)}
+.hero-contenedor{max-width:1240px;grid-template-columns:1.05fr .95fr;gap:55px}
+.hero-izquierda{max-width:650px}
+.hero-etiqueta,.sobrelinea{display:inline-block;color:var(--dorado);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.titulo-principal{display:block;text-align:left;align-items:flex-start;font-size:clamp(44px,6vw,76px);line-height:1.02;margin:20px 0 24px;text-transform:none}
+.titulo-principal .america{display:block}
+.hero p{font-size:clamp(16px,1.5vw,19px);max-width:570px;color:#e8f0eb;line-height:1.8;margin-bottom:30px}
+.hero-acciones{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.hero-acciones .btn{display:inline-flex;align-items:center;gap:12px}
+.hero-enlace{color:#fff;text-decoration:none;font-weight:600;border-bottom:1px solid #ffffff88;padding:8px 0}
+.hero-imagen-marco{position:relative;padding:12px;border:1px solid #ffffff35;border-radius:30px;background:#ffffff12;box-shadow:0 28px 70px #001a1380}
+.hero-imagen-marco .mapa{width:100%;max-width:none;height:440px;object-fit:cover;border-radius:22px;box-shadow:none}
+.hero-flotante{position:absolute;background:#fff;color:#164432;padding:12px 17px;border-radius:14px;font-size:13px;font-weight:700;box-shadow:0 12px 30px #001a1350}
+.hero-flotante-uno{left:-25px;top:45px}.hero-flotante-dos{right:-20px;bottom:45px}
+.hero-sello{display:flex;align-items:center;gap:13px;margin-top:36px;color:#fff}
+.hero-sello>span{font-size:30px}.hero-sello strong,.hero-sello small{display:block}.hero-sello small{color:#c9dbd1;font-size:12px;margin-top:3px}
+.hero-desliza{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);color:#e5eee8;text-decoration:none;font-size:12px;letter-spacing:1px;text-transform:uppercase}
+.hero-desliza span{color:var(--dorado);font-size:18px;margin-left:8px}
+.bienvenida{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;padding:78px max(8%,calc((100% - 1150px)/2));background:var(--crema)}
+.bienvenida h2{font-size:clamp(27px,3.5vw,42px);line-height:1.2;color:#164432;margin-top:12px}
+.bienvenida h2 em{color:#b17b19;font-style:normal}
+.bienvenida p{font-size:16px;line-height:1.9;color:#53645b}
+.contenido{scroll-margin-top:95px}
+section[id]{scroll-margin-top:95px}
+.card{opacity:1;transform:none}
+@media(max-width:900px){
+ .contenedor{width:92%;flex-wrap:wrap}.menu-toggle{display:block}
+ nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 14px}
+ nav.abierto{display:flex}nav a{padding:11px 8px;border-top:1px solid #ffffff20}
+ .hero{padding:65px 0 85px}.hero-contenedor{grid-template-columns:1fr;gap:42px;text-align:center}
+ .hero-izquierda{margin:auto}.titulo-principal{align-items:center;text-align:center;font-size:clamp(42px,9vw,64px)}
+ .hero p{margin-left:auto;margin-right:auto}.hero-acciones,.hero-sello{justify-content:center}
+ .hero-imagen-marco{max-width:620px;margin:auto}.hero-imagen-marco .mapa{height:340px}
+ .bienvenida{grid-template-columns:1fr;gap:20px;padding:60px 8%}
+}
+@media(max-width:520px){
+ .logo{font-size:17px}.hero{margin-top:70px}.hero-imagen-marco .mapa{height:250px}
+ .hero-flotante{font-size:11px;padding:9px 11px}.hero-flotante-uno{left:-8px}.hero-flotante-dos{right:-8px}
+ .hero-acciones{flex-direction:column;gap:15px}.contenido{padding:65px 6%}
+ .titulo h2{font-size:30px}.cards{grid-template-columns:1fr}
+}
