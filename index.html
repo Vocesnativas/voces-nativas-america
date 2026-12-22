@@ -31,15 +31,15 @@
 
             </div>
 
-            <nav>
-
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+            <nav id="menuPrincipal">
                 <a href="#inicio">Inicio</a>
-                <a href="#mision">Misión</a>
-                <a href="#lenguas">Lenguas</a>
-                <a href="#objetivos">Objetivos</a>
                 <a href="#paises">Países</a>
+                <a href="#lenguas">Lenguas</a>
+                <a href="#recursos">Recursos</a>
+                <a href="#mision">Nuestra misión</a>
+                <a href="#galeria">Galería</a>
                 <a href="#contacto">Contacto</a>
-
             </nav>
 
         </div>
@@ -49,38 +49,30 @@
     <!-- ================= HERO ================= -->
 
 <section id="inicio" class="hero">
-
     <div class="hero-contenedor">
-
         <div class="hero-izquierda">
-
-            <h1>Voces Nativas de América</h1>
-
-            <p>
-                Plataforma educativa para conocer,
-                aprender y preservar las lenguas indígenas
-                de América.
-            </p>
-
-            <a href="#paises" class="btn btn-secundario">
-                🌎 Explorar
-            </a>
-
+            <span class="hero-etiqueta">Memoria · identidad · diversidad</span>
+            <h1 class="titulo-principal">Voces Nativas <span class="america">de América</span></h1>
+            <p>Un encuentro con las lenguas, los saberes y las culturas de los pueblos originarios del continente. Explora, aprende y ayuda a mantener vivas sus voces.</p>
+            <div class="hero-acciones">
+                <a href="#paises" class="btn btn-secundario">Explorar América <span aria-hidden="true">→</span></a>
+                <a href="#lenguas" class="hero-enlace">Conocer las lenguas</a>
+            </div>
+            <div class="hero-sello"><span>🌎</span><div><strong>Un continente, muchas voces</strong><small>Un patrimonio vivo que merece ser conocido.</small></div></div>
         </div>
-
-        <!-- DERECHA -->
-
         <div class="hero-derecha">
-
-           <img
-    src="https://placehold.co/600x600/0b5d3b/ffffff?text=MAPA+DE+AMERICA"
-    alt="Mapa de América"
-    class="mapa">
-
+            <div class="hero-imagen-marco">
+                <img src="https://placehold.co/720x640/164b3b/f7e8c5?text=AMERICA+PLURICULTURAL" alt="Ilustración representativa de la diversidad cultural de América" class="mapa">
+                <span class="hero-flotante hero-flotante-uno">🪶 Saberes ancestrales</span>
+                <span class="hero-flotante hero-flotante-dos">🗣️ Lenguas vivas</span>
+            </div>
         </div>
-
     </div>
-
+    <a class="hero-desliza" href="#descubre">Descubre el proyecto <span>↓</span></a>
+</section>
+<section id="descubre" class="bienvenida">
+    <div><span class="sobrelinea">BIENVENIDOS</span><h2>Las lenguas cuentan historias. <em>Las culturas mantienen viva la memoria.</em></h2></div>
+    <p>Este espacio educativo invita a descubrir la riqueza lingüística y cultural de América desde el respeto, la curiosidad y el reconocimiento de sus comunidades.</p>
 </section>
     <!-- ================= ¿QUÉ ENCONTRARÁS? ================= -->
 
