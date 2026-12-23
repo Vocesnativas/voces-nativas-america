@@ -35,4 +35,5 @@ paraguay:{titulo:"Paraguay",pueblos:"Pueblos Ava Guaraní, Paĩ Tavyterã, Nivac
 const selector=document.getElementById("countrySelect"),salida=document.getElementById("countryResult");
 selector.addEventListener("change",()=>{const d=datos[selector.value];salida.innerHTML=d?'<h3>'+d.titulo+'</h3><p><strong>Algunos pueblos:</strong> '+d.pueblos+'</p><p>'+d.nota+'</p>':'<h3>Tu recorrido comienza aquí</h3><p>Al elegir un país aparecerán algunos ejemplos de pueblos y una breve descripción.</p>';});
 document.querySelectorAll('.side a').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('.side a').forEach(x=>x.classList.remove('active'));a.classList.add('active')}));
-</script></body></html>
+</script><script src="../../guia-amaru.js" defer></script>
+</body></html>
